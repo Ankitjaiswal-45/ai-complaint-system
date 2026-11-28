@@ -1,4 +1,5 @@
 import os
+import nltk
 from dotenv import load_dotenv
 from fastapi.security import APIKeyHeader
 import re
